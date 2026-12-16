@@ -76,13 +76,21 @@ h2 { margin: 0; color: #6157e8; font-size: clamp(23px, 2.6vw, 32px); font-weight
 .student-card {
   width: min(100%, 420px);
   margin: 0 auto;
-  padding: 10px;
+  padding: 24px 24px 32px;
   border-radius: 20px;
   background: white;
   box-shadow: 0 25px 50px rgba(67, 57, 167, .15);
+  text-align: center;
 }
-.student-card img { display: block; width: 100%; height: auto; border-radius: 12px; }
-.student-card figcaption { padding: 14px 8px 7px; color: #646f86; font-size: 13px; font-weight: 600; text-align: center; }
+.card-header { display: flex; align-items: center; justify-content: space-between; color: #6259d9; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; }
+.card-header span:last-child { font-size: 20px; }
+.student-photo { display: block; width: 136px; height: 136px; margin: 20px auto 18px; border-radius: 50%; }
+.student-card h3 { margin: 0; font-size: 22px; letter-spacing: -.5px; }
+.campus { margin: 6px 0 20px; color: #788298; font-size: 14px; }
+.student-qr { display: block; width: min(100%, 250px); height: auto; margin: 0 auto; }
+.student-id { display: inline-flex; gap: 8px; margin: 18px 0 0; padding: 8px 14px; border-radius: 20px; color: #5146e5; background: #eeedff; font-size: 13px; font-weight: 700; }
+.student-id span { color: #788298; font-weight: 500; }
+.course { max-width: 290px; margin: 20px auto 0; color: #646f86; font-size: 13px; line-height: 1.5; }
 
 .footer { padding: 23px 0; border-top: 1px solid #e8ebf3; color: #99a2b3; font-size: 12px; }
 .footer span span { color: #8178ed; }
