@@ -38,12 +38,14 @@ body { margin: 0; }
 .student-card {
   width: min(100%, 520px);
   margin: 32px auto 0;
+  transform: none;
 }
 
 .student-card img {
   display: block;
   width: 100%;
   height: auto;
+  transform: none;
 }
 
 .footer {
