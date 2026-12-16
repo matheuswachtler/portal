@@ -5,23 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#000080">
   <title>Portal do Aluno | Identificação Estudantil</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <div class="page">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div class="university-name"><strong>UNIP</strong><span>Universidade Paulista</span></div>
+        <a href="https://www.unip.br/">Acessar site da UNIP <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
     <main class="main">
       <header class="intro">
         <h1 id="page-title">Portal do Aluno</h1>
         <h2>Identificação Estudantil</h2>
       </header>
 
-      <figure class="student-card">
-        <img src="carteirinha-central.png" alt="Carteirinha estudantil de Matheus Wachtler, Campus Vergueiro, com foto, QR Code, matrícula 424107932 e curso de Tecnologia em Análise e Desenvolvimento de Sistemas">
-      </figure>
+      <div class="content">
+        <nav class="navigation" aria-label="Navegação do estudante">
+          <p class="navigation-title">ÁREA DO ESTUDANTE</p>
+          <a class="current-link" href="#identificacao" aria-current="location"><span aria-hidden="true">▣</span> Identificação estudantil</a>
+          <a href="https://www.unip.br/cursos/graduacao"><span aria-hidden="true">▤</span> Cursos de graduação <span class="external" aria-hidden="true">↗</span></a>
+          <a href="https://www.unip.br/universidade/localidades"><span aria-hidden="true">⌖</span> Campi e localidades <span class="external" aria-hidden="true">↗</span></a>
+          <a href="https://www.unip.br/atendimento"><span aria-hidden="true">ⓘ</span> Atendimento <span class="external" aria-hidden="true">↗</span></a>
+        </nav>
+
+        <figure class="student-card" id="identificacao">
+          <img src="carteirinha-central.png" alt="Carteirinha estudantil de Matheus Wachtler, Campus Vergueiro, com foto, QR Code, matrícula 424107932 e curso de Tecnologia em Análise e Desenvolvimento de Sistemas">
+        </figure>
+
+        <aside class="information">
+          <span class="information-icon" aria-hidden="true">ⓘ</span>
+          <h3>Identificação estudantil</h3>
+          <p>Consulte sua carteirinha e apresente o QR Code quando necessário.</p>
+          <a href="https://www.unip.br/atendimento">Canais de atendimento <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
     </main>
 
     <footer class="footer">
-      <span>Portal do Aluno</span>
+      <span>Portal do Aluno · Página pessoal, não oficial da UNIP.</span>
     </footer>
   </div>
 </body>
