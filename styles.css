@@ -1,7 +1,7 @@
 :root {
   font-family: "Segoe UI", Arial, sans-serif;
-  color: #17213d;
-  background: #f5f7fb;
+  color: #172d55;
+  background: #f2f6fa;
 }
 
 * { box-sizing: border-box; }
@@ -12,6 +12,8 @@ body { margin: 0; }
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  border-top: 8px solid #000080;
+  background: linear-gradient(180deg, #e8f1fa 0, #f7f9fc 320px, #fff 100%);
 }
 
 .main {
@@ -30,7 +32,7 @@ body { margin: 0; }
 
 .intro h2 {
   margin: 10px 0 0;
-  color: #6157e8;
+  color: #075ebd;
   font-size: clamp(21px, 4vw, 28px);
   font-weight: 600;
 }
@@ -52,8 +54,8 @@ body { margin: 0; }
   width: min(100% - 40px, 1200px);
   margin: 0 auto;
   padding: 23px 0;
-  border-top: 1px solid #e8ebf3;
-  color: #788298;
+  border-top: 1px solid #d5e0ec;
+  color: #52677e;
   font-size: 12px;
   text-align: center;
 }
